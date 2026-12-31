@@ -345,3 +345,7 @@ python3 tests/cuda_correctness.py
 ```
 
 Run the benchmarks separately when ready; they can take considerably longer, especially the MPI benchmark because it tests multiple process counts at every input size.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). Third-party materials retain their respective licenses and rights.
